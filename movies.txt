@@ -1,0 +1,161 @@
+The Shawshank Redemption, Crime, Drama, 1994, Frank Darabont, 9.3
+The Godfather, Crime, Drama, 1972, Francis Ford Coppola, 9.2
+The Dark Knight, Action, Crime, 2008, Christopher Nolan, 9.0
+Pulp Fiction, Crime, Drama, 1994, Quentin Tarantino, 8.9
+The Godfather: Part II, Crime, Drama, 1974, Francis Ford Coppola, 9.0
+The Lord of the Rings: The Return of the King, Adventure, Fantasy, 2003, Peter Jackson, 8.9
+Schindler’s List, Biography, Drama, 1993, Steven Spielberg, 8.9
+Se7en, Drama, Mystery, 1995, David Fincher, 8.6
+The Lord of the Rings: The Fellowship of the Ring, Action, Adventure, 2001, Peter Jackson, 8.8
+The Lord of the Rings: The Two Towers, Adventure, Drama, 2002, Peter Jackson, 8.7
+Fight Club, Drama, Thriller, 1999, David Fincher, 8.8
+Forrest Gump, Drama, Romance, 1994, Robert Zemeckis, 8.8
+Inception, Action, Sci-Fi, 2010, Christopher Nolan, 8.8
+The Matrix, Action, Sci-Fi, 1999, Wachowski Brothers, 8.7
+Goodfellas, Biography, Crime, 1990, Martin Scorsese, 8.7
+Seven Samurai, Action, Adventure, 1954, Akira Kurosawa, 8.6
+The Silence of the Lambs, Crime, Drama, 1991, Jonathan Demme, 8.6
+Inglourious Basterds, Adventure, Drama, 2009, Quentin Tarantino, 8.3
+Se7en, Crime, Mystery, 1995, David Fincher, 8.6  
+It's a Wonderful Life, Drama, Family, 1946, Frank Capra, 8.6  
+The Silence of the Lambs, Crime, Thriller, 1991, Jonathan Demme, 8.6  
+Seven Samurai, Adventure, Drama, 1954, Akira Kurosawa, 8.6  
+Saving Private Ryan, Drama, War, 1998, Steven Spielberg, 8.6  
+The Green Mile, Drama, Fantasy, 1999, Frank Darabont, 8.6  
+Interstellar, Adventure, Sci-Fi, 2014, Christopher Nolan, 8.7  
+Star Wars: Episode V – The Empire Strikes Back, Action, Sci-Fi, 1980, Irvin Kershner, 8.7  
+Goodfellas, Biography, Crime, 1990, Martin Scorsese, 8.7  
+One Flew Over the Cuckoo’s Nest, Drama, Crime, 1975, Miloš Forman, 8.7  
+The Matrix, Action, Sci-Fi, 1999, Wachowski Brothers, 8.7  
+Forrest Gump, Drama, Romance, 1994, Robert Zemeckis, 8.8  
+Inception, Action, Sci-Fi, 2010, Christopher Nolan, 8.8  
+Fight Club, Drama, Thriller, 1999, David Fincher, 8.8  
+The Lord of the Rings: The Two Towers, Adventure, Drama, 2002, Peter Jackson, 8.8  
+The Lord of the Rings: The Fellowship of the Ring, Adventure, Fantasy, 2001, Peter Jackson, 8.9  
+Pulp Fiction, Crime, Drama, 1994, Quentin Tarantino, 8.8  
+Schindler’s List, Biography, History, 1993, Steven Spielberg, 9.0  
+The Lord of the Rings: The Return of the King, Adventure, Fantasy, 2003, Peter Jackson, 9.0  
+12 Angry Men, Drama, Crime, 1957, Sidney Lumet, 9.0  
+The Dark Knight, Action, Crime, 2008, Christopher Nolan, 9.1  
+The Godfather Part II, Crime, Drama, 1974, Francis Ford Coppola, 9.0  
+The Godfather, Crime, Drama, 1972, Francis Ford Coppola, 9.2  
+The Shawshank Redemption, Drama, Crime, 1994, Frank Darabont, 9.3  
+Braveheart, Biography, Drama, 1995, Mel Gibson, 8.3 
+Children of Heaven, Family, Drama, 1997, Majid Majidi, 8.2 
+Central Station, Drama, Road Movie, 1998, Walter Salles, 8.0 
+Cast Away, Adventure, Drama, 2000, Robert Zemeckis, 7.8 
+Gladiator, Action, Drama, 2000, Ridley Scott, 8.5 
+Into the Wild, Adventure, Biography, 2007, Sean Penn, 8.1 
+Empire of the Sun, Biography, War, 1987, Steven Spielberg, 7.7 
+Hotel Rwanda, Biography, History, 2004, Terry George, 8.1 
+Boyhood, Drama, Coming-of-age, 2014, Richard Linklater, 7.9 
+Moonlight, Drama, Biography, 2016, Barry Jenkins, 7.4 
+The Master, Drama, Psychological, 2012, Paul Thomas Anderson, 7.2 
+Roma, Drama, History, 2018, Alfonso Cuarón, 7.7 
+Get Out, Horror, Thriller, 2017, Jordan Peele, 7.7 
+Inside Llewyn Davis, Music, Drama, 2013, Coen Brothers, 7.5 
+Spider-Man: Into the Spider-Verse, Action, Animation, 2019, Bob Persichetti et al., 8.4 
+Mad Max: Fury Road, Action, Adventure, 2015, George Miller, 8.1 
+Parasite, Thriller, Drama, 2019, Bong Joon-ho, 8.6 
+The Social Network, Biography, Drama, 2010, David Fincher, 7.7 
+Her, Romance, Sci-Fi, 2013, Spike Jonze, 7.9 
+Ex Machina, Drama, Sci-Fi, 2014, Alex Garland, 7.7 
+The Grand Budapest Hotel, Comedy, Drama, 2014, Wes Anderson, 8.1 
+A Separation, Drama, Mystery, 2011, Asghar Farhadi, 8.3 
+Eternal Sunshine of the Spotless Mind, Romance, Sci-Fi, 2004, Michel Gondry, 8.3 
+There Will Be Blood, Drama, Biography, 2007, Paul Thomas Anderson, 8.2 
+Forrest Gump, Drama, Romance, 1994, Robert Zemeckis, 8.8  
+The Lord of the Rings: The Two Towers, Adventure, Drama, 2002, Peter Jackson, 8.8  
+Inception, Action, Sci-Fi, 2010, Christopher Nolan, 8.8  
+Star Wars: Episode V – The Empire Strikes Back, Sci-Fi, Adventure, 1980, Irvin Kershner, 8.7  
+The Matrix, Action, Sci-Fi, 1999, Wachowskis, 8.7  
+Goodfellas, Biography, Crime, 1990, Martin Scorsese, 8.7  
+Interstellar, Adventure, Sci-Fi, 2014, Christopher Nolan, 8.7  
+One Flew Over the Cuckoo’s Nest, Drama, Crime, 1975, Miloš Forman, 8.7  
+Se7en, Crime, Mystery, 1995, David Fincher, 8.6  
+It’s a Wonderful Life, Drama, Family, 1946, Frank Capra, 8.6  
+The Silence of the Lambs, Crime, Thriller, 1991, Jonathan Demme, 8.6  
+Seven Samurai, Adventure, Drama, 1954, Akira Kurosawa, 8.6  
+Saving Private Ryan, War, Drama, 1998, Steven Spielberg, 8.6  
+City of God, Crime, Drama, 2002, Fernando Meirelles, 8.6  
+Life Is Beautiful, Comedy, Drama, 1997, Roberto Benigni, 8.6  
+Spirited Away, Animation, Fantasy, 2001, Hayao Miyazaki, 8.6  
+The Green Mile, Drama, Fantasy, 1999, Frank Darabont, 8.6  
+Psycho, Horror, Mystery, 1960, Alfred Hitchcock, 8.6  
+Léon: The Professional, Crime, Drama, 1994, Luc Besson, 8.5  
+The Usual Suspects, Crime, Mystery, 1995, Bryan Singer, 8.5  
+Back to the Future, Adventure, Comedy, 1985, Robert Zemeckis, 8.5  
+Terminator 2: Judgment Day, Action, Sci-Fi, 1991, James Cameron, 8.5  
+American History X, Drama, Crime, 1998, Tony Kaye, 8.5  
+Modern Times, Comedy, Drama, 1936, Charlie Chaplin, 8.5  
+City Lights, Comedy, Drama, 1931, Charlie Chaplin, 8.5  
+Raiders of the Lost Ark, Action, Adventure, 1981, Steven Spielberg, 8.5  
+The Shining, Horror, Drama, 1980, Stanley Kubrick, 8.4  
+Paths of Glory, Drama, War, 1957, Stanley Kubrick, 8.4  
+Django Unchained, Western, Drama, 2012, Quentin Tarantino, 8.4  
+WALL-E, Animation, Adventure, 2008, Andrew Stanton, 8.4  
+Avengers: Endgame, Action, Sci-Fi, 2019, Anthony Russo/ Joe Russo, 8.4  
+The Dark Knight Rises, Action, Thriller, 2012, Christopher Nolan, 8.4  
+Once Upon a Time in the West, Western, Drama, 1968, Sergio Leone, 8.4  
+Witness for the Prosecution, Drama, Mystery, 1957, Billy Wilder, 8.4  
+Alien, Horror, Sci-Fi, 1979, Ridley Scott, 8.4  
+Avengers: Infinity War, Action, Sci-Fi, 2018, Russo Brothers, 8.4  
+Oldboy, Mystery, Thriller, 2003, Park Chan-wook, 8.4  
+Once Upon a Time in America, Crime, Drama, 1984, Sergio Leone, 8.4  
+Das Boot, War, Drama, 1981, Wolfgang Petersen, 8.4  
+Citizen Kane, Drama, Mystery, 1941, Orson Welles, 8.4  
+Your Name., Animation, Fantasy, 2016, Makoto Shinkai, 8.3  
+Vertigo, Mystery, Thriller, 1958, Alfred Hitchcock, 8.3  
+North by Northwest, Adventure, Mystery, 1959, Alfred Hitchcock, 8.3  
+Star Wars: Episode VI – Return of the Jedi, Adventure, Sci-Fi, 1983, Richard Marquand, 8.3  
+Casablanca, Drama, Romance, 1942, Michael Curtiz, 8.3  
+Cinema Paradiso, Drama, Romance, 1988, Giuseppe Tornatore, 8.3  
+Amélie, Romance, Comedy, 2001, Jean-Pierre Jeunet, 8.3  
+Apocalypse Now, Drama, War, 1979, Francis Ford Coppola, 8.5  
+American Beauty, Drama, Romance, 1999, Sam Mendes, 8.5  
+Taxi Driver, Crime, Drama, 1976, Martin Scorsese, 8.5  
+WALL-E, Animation, Adventure, 2008, Andrew Stanton, 8.5  
+American History X, Drama, Crime, 1998, Tony Kaye, 8.5  
+Vertigo, Mystery, Thriller, 1958, Alfred Hitchcock, 8.5  
+Paths of Glory, Drama, War, 1957, Stanley Kubrick, 8.5  
+Amélie, Romance, Comedy, 2001, Jean-Pierre Jeunet, 8.5  
+Double Indemnity, Crime, Thriller, 1944, Billy Wilder, 8.5  
+To Kill a Mockingbird, Drama, Crime, 1962, Robert Mulligan, 8.5  
+The Departed, Crime, Drama, 2006, Martin Scorsese, 8.5  
+Alien, Horror, Sci-Fi, 1979, Ridley Scott, 8.5  
+The Elephant Man, Biography, Drama, 1980, David Lynch, 8.1
+October Sky, Biography, Drama, 1999, Joe Johnston, 8.1
+Central Station, Drama, Family, 1998, Walter Salles, 8.0
+The Right Stuff, Biography, Drama, 1983, Philip Kaufman, 8.0
+Spartacus, History, Drama, 1960, Stanley Kubrick/Anthony Mann, 7.9
+Trainspotting, Crime, Drama, 1996, Danny Boyle, 8.2
+Once Upon a Time in America, Crime, Drama, 1984, Sergio Leone, 8.4
+The Killing Fields, Biography, Drama, 1984, Roland Joffé, 7.9
+Clerks, Comedy, Drama, 1994, Kevin Smith, 7.8
+Gandhi, Biography, History, 1982, Richard Attenborough, 8.1
+Close Encounters of the Third Kind, Sci-Fi, Adventure, 1977, Steven Spielberg, 8.0
+The Thing, Horror, Sci-Fi, 1982, John Carpenter, 8.1
+The Big Lebowski, Comedy, Crime, 1998, Coen Brothers, 8.1
+Das siebente Siegel, Drama, Fantasy, 1957, Ingmar Bergman, 8.0
+Spotlight, Drama, Biography, 2015, Tom McCarthy, 8.1
+Terminator, Sci-Fi, Action, 1984, James Cameron, 8.1
+Hotel Rwanda, Biography, Drama, 2004, Terry George, 8.1
+Platoon, War, Drama, 1986, Oliver Stone, 8.1
+Jai Bhim, Crime, Drama, 2021, TJ Gnanavel, 8.1
+The Graduate, Comedy, Drama, 1967, Mike Nichols, 8.1
+Casino, Crime, Drama, 1995, Scorsese, 8.1
+Finding Nemo, Animation, Adventure, 2003, Andrew Stanton, 8.1
+V for Vendetta, Action, Thriller, 2006, James McTeigue, 8.1
+Twelve Monkeys, Sci-Fi, Thriller, 1995, Terry Gilliam, 8.1
+My Neighbor Totoro, Animation, Family, 1988, Hayao Miyazaki, 8.1
+The Night of the Hunter, Thriller, Crime, 1955, Charles Laughton, 8.1
+Ratatouille, Animation, Comedy, 2007, Brad Bird, 8.0
+The 400 Blows, Drama, Coming-of-age, 1959, François Truffaut, 8.0
+The Battle of Algiers, Drama, War, 1966, Gillo Pontecorvo, 8.0
+Avatar, Sci-Fi, Action, 2009, James Cameron, 8.0
+Mary and Max, Animation, Comedy-Drama, 2009, Adam Elliot, 8.1
+The Gold Rush, Comedy, Adventure, 1925, Charlie Chaplin, 8.0
+Howl's Moving Castle, Animation, Fantasy, 2004, Hayao Miyazaki, 8.0
+Pan's Labyrinth, Fantasy, Drama, 2006, Guillermo del Toro, 8.1
+Ran, Drama, War, 1985, Akira Kurosawa, 8.0
+Top Gun: Maverick, Action, Drama, 2022, Joseph Kosinski, 8.0

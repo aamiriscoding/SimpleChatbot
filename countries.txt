@@ -1,0 +1,195 @@
+Afghanistan, Kabul, Afghani
+Albania, Tirana, Lek
+Algeria, Algiers, Dinar
+Andorra, Andorra la Vella, Euro
+Angola, Luanda, Kwanza
+Antigua and Barbuda, Saint John's, East Caribbean Dollar
+Argentina, Buenos Aires, Peso
+Armenia, Yerevan, Dram
+Australia, Canberra, Australian Dollar
+Austria, Vienna, Euro
+Azerbaijan, Baku, Manat
+Bahamas, Nassau, Bahamian Dollar
+Bahrain, Manama, Bahraini Dinar
+Bangladesh, Dhaka, Taka
+Barbados, Bridgetown, Barbados Dollar
+Belarus, Minsk, Belarusian Ruble
+Belgium, Brussels, Euro
+Belize, Belmopan, Belize Dollar
+Benin, Porto-Novo, West African CFA Franc
+Bhutan, Thimphu, Ngultrum
+Bolivia, Sucre, Boliviano
+Bosnia and Herzegovina, Sarajevo, Convertible Mark
+Botswana, Gaborone, Pula
+Brazil, Brasília, Real
+Brunei, Bandar Seri Begawan, Brunei Dollar
+Bulgaria, Sofia, Lev
+Burkina Faso, Ouagadougou, West African CFA Franc
+Burundi, Gitega, Burundi Franc
+Cabo Verde, Praia, Escudo
+Cambodia, Phnom Penh, Riel
+Cameroon, Yaoundé, Central African CFA Franc
+Canada, Ottawa, Canadian Dollar
+Central African Republic, Bangui, Central African CFA Franc
+Chad, N'Djamena, Central African CFA Franc
+Chile, Santiago, Peso
+China, Beijing, Yuan
+Colombia, Bogotá, Colombian Peso
+Comoros, Moroni, Comorian Franc
+Congo (Congo-Brazzaville), Brazzaville, Central African CFA Franc
+Costa Rica, San José, Costa Rican Colón
+Croatia, Zagreb, Euro
+Cuba, Havana, Cuban Peso
+Cyprus, Nicosia, Euro
+Czech Republic, Prague, Czech Koruna
+Democratic Republic of the Congo, Kinshasa, Congolese Franc
+Denmark, Copenhagen, Danish Krone
+Djibouti, Djibouti, Djiboutian Franc
+Dominica, Roseau, East Caribbean Dollar
+Dominican Republic, Santo Domingo, Dominican Peso
+Ecuador, Quito, United States Dollar
+Egypt, Cairo, Egyptian Pound
+El Salvador, San Salvador, United States Dollar
+Equatorial Guinea, Malabo, Central African CFA Franc
+Eritrea, Asmara, Nakfa
+Estonia, Tallinn, Euro
+Eswatini, Mbabane, Lilangeni
+Ethiopia, Addis Ababa, Birr
+Fiji, Suva, Fijian Dollar
+Finland, Helsinki, Euro
+France, Paris, Euro
+Gabon, Libreville, Central African CFA Franc
+Gambia, Banjul, Dalasi
+Georgia, Tbilisi, Lari
+Germany, Berlin, Euro
+Ghana, Accra, Ghanaian Cedi
+Greece, Athens, Euro
+Grenada, St. George's, East Caribbean Dollar
+Guatemala, Guatemala City, Quetzal
+Guinea, Conakry, Guinean Franc
+Guinea-Bissau, Bissau, West African CFA Franc
+Guyana, Georgetown, Guyanese Dollar
+Haiti, Port-au-Prince, Gourde
+Honduras, Tegucigalpa, Lempira
+Hungary, Budapest, Forint
+Iceland, Reykjavik, Icelandic Krona
+India, New Delhi, Indian Rupee
+Indonesia, Jakarta, Rupiah
+Iran, Tehran, Rial
+Iraq, Baghdad, Dinar
+Ireland, Dublin, Euro
+Israel, Jerusalem, Israeli Shekel
+Italy, Rome, Euro
+Jamaica, Kingston, Jamaican Dollar
+Japan, Tokyo, Yen
+Jordan, Amman, Jordanian Dinar
+Kazakhstan, Astana, Tenge
+Kenya, Nairobi, Kenyan Shilling
+Kiribati, Tarawa, Australian Dollar
+Kuwait, Kuwait City, Kuwaiti Dinar
+Kyrgyzstan, Bishkek, Som
+Laos, Vientiane, Kip
+Latvia, Riga, Euro
+Lebanon, Beirut, Lebanese Pound
+Lesotho, Maseru, Loti
+Liberia, Monrovia, Liberian Dollar
+Libya, Tripoli, Libyan Dinar
+Liechtenstein, Vaduz, Swiss Franc
+Lithuania, Vilnius, Euro
+Luxembourg, Luxembourg, Euro
+Madagascar, Antananarivo, Malagasy Ariary
+Malawi, Lilongwe, Malawian Kwacha
+Malaysia, Kuala Lumpur, Ringgit
+Maldives, Malé, Rufiyaa
+Mali, Bamako, West African CFA Franc
+Malta, Valletta, Euro
+Marshall Islands, Majuro, United States Dollar
+Mauritania, Nouakchott, Ouguiya
+Mauritius, Port Louis, Mauritian Rupee
+Mexico, Mexico City, Mexican Peso
+Micronesia, Palikir, United States Dollar
+Moldova, Chișinău, Moldovan Leu
+Monaco, Monaco, Euro
+Mongolia, Ulaanbaatar, Tugrik
+Montenegro, Podgorica, Euro
+Morocco, Rabat, Moroccan Dirham
+Mozambique, Maputo, Metical
+Myanmar, Naypyidaw, Kyat
+Namibia, Windhoek, Namibian Dollar
+Nauru, Yaren, Australian Dollar
+Nepal, Kathmandu, Nepalese Rupee
+Netherlands, Amsterdam, Euro
+New Zealand, Wellington, New Zealand Dollar
+Nicaragua, Managua, Córdoba
+Niger, Niamey, West African CFA Franc
+Nigeria, Abuja, Naira
+North Korea, Pyongyang, North Korean Won
+North Macedonia, Skopje, Macedonian Denar
+Norway, Oslo, Norwegian Krone
+Oman, Muscat, Rial
+Pakistan, Islamabad, Pakistani Rupee
+Palau, Ngerulmud, United States Dollar
+Palestine, Ramallah, Israeli Shekel
+Panama, Panama City, Balboa
+Papua New Guinea, Port Moresby, Kina
+Paraguay, Asunción, Guarani
+Peru, Lima, Sol
+Philippines, Manila, Peso
+Poland, Warsaw, Zloty
+Portugal, Lisbon, Euro
+Qatar, Doha, Qatari Riyal
+Romania, Bucharest, Romanian Leu
+Russia, Moscow, Russian Ruble
+Rwanda, Kigali, Rwandan Franc
+Saint Kitts and Nevis, Basseterre, East Caribbean Dollar
+Saint Lucia, Castries, East Caribbean Dollar
+Saint Vincent and the Grenadines, Kingstown, East Caribbean Dollar
+Samoa, Apia, Tala
+San Marino, San Marino, Euro
+Sao Tome and Principe, São Tomé, Dobra
+Saudi Arabia, Riyadh, Saudi Riyal
+Senegal, Dakar, West African CFA Franc
+Serbia, Belgrade, Serbian Dinar
+Seychelles, Victoria, Seychellois Rupee
+Sierra Leone, Freetown, Leone
+Singapore, Singapore, Singapore Dollar
+Slovakia, Bratislava, Euro
+Slovenia, Ljubljana, Euro
+Solomon Islands, Honiara, Solomon Islands Dollar
+Somalia, Mogadishu, Somali Shilling
+South Africa, Pretoria, Rand
+South Korea, Seoul, South Korean Won
+South Sudan, Juba, South Sudanese Pound
+Spain, Madrid, Euro
+Sri Lanka, Sri Jayawardenepura Kotte, Sri Lankan Rupee
+Sudan, Khartoum, Sudanese Pound
+Suriname, Paramaribo, Surinamese Dollar
+Sweden, Stockholm, Swedish Krona
+Switzerland, Bern, Swiss Franc
+Syria, Damascus, Syrian Pound
+Taiwan, Taipei, New Taiwan Dollar
+Tajikistan, Dushanbe, Somoni
+Tanzania, Dodoma, Tanzanian Shilling
+Thailand, Bangkok, Baht
+Timor-Leste, Dili, United States Dollar
+Togo, Lomé, West African CFA Franc
+Tonga, Nukuʻalofa, Paʻanga
+Trinidad and Tobago, Port of Spain, Trinidad and Tobago Dollar
+Tunisia, Tunis, Tunisian Dinar
+Turkey, Ankara, Turkish Lira
+Turkmenistan, Ashgabat, Turkmenistani Manat
+Tuvalu, Funafuti, Australian Dollar
+Uganda, Kampala, Ugandan Shilling
+Ukraine, Kyiv, Hryvnia
+United Arab Emirates, Abu Dhabi, UAE Dirham
+United Kingdom, London, Pound Sterling
+United States, Washington, D.C., United States Dollar
+Uruguay, Montevideo, Uruguayan Peso
+Uzbekistan, Tashkent, Uzbekistani Som
+Vanuatu, Port Vila, Vatu
+Vatican City, Vatican City, Euro
+Venezuela, Caracas, Bolívar
+Vietnam, Hanoi, Dong
+Yemen, Sana'a, Yemeni Rial
+Zambia, Lusaka, Zambian Kwacha
+Zimbabwe, Harare, Zimbabwean Dollar
